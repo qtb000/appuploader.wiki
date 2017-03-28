@@ -61,7 +61,8 @@ APP IDs在后面创建发布文件，创建APP时都要用到。
 
 2.1打开程序，输入苹果开发者中心账号，登录。
 
- ![](https://static.oschina.net/uploads/img/201703/16181719_88mp.jpg)
+![](https://static.oschina.net/uploads/img/201703/16181719_88mp.jpg)
+
 2.2选择Certification
 
 ![](https://static.oschina.net/uploads/space/2017/0322/095037_dIcC_3284589.png)
@@ -81,10 +82,11 @@ APP IDs在后面创建发布文件，创建APP时都要用到。
  
 3.1回到软件点击Profiles
 
- ![](https://static.oschina.net/uploads/space/2017/0322/095057_dOzQ_3284589.png)
+![](https://static.oschina.net/uploads/space/2017/0322/095057_dOzQ_3284589.png)
+
 3.2点击+ADD，这里有开发描述文件等等选项，这里选发布描述文件。
  
- ![](https://static.oschina.net/uploads/img/201703/16181720_yL4s.jpg)
+![](https://static.oschina.net/uploads/img/201703/16181720_yL4s.jpg)
 
 3.3选择APP IDs，之前在开发者中心创建的，这里会自动出现。
 
@@ -93,6 +95,7 @@ APP IDs在后面创建发布文件，创建APP时都要用到。
 3.4勾选刚创建的发布证书关联好，输入name，点击ok
 
 ![](https://static.oschina.net/uploads/img/201703/16181721_YSSV.jpg)
+
 3.5此时生成了发布描述文件，点击 Download下载到电脑保存
  
 ![](https://static.oschina.net/uploads/space/2017/0322/095128_5LW3_3284589.png)
@@ -101,22 +104,25 @@ APP IDs在后面创建发布文件，创建APP时都要用到。
 
 4.1回到软件，点击ItunerConnect，进入iTunes Connect创建APP。
 
- ![](https://static.oschina.net/uploads/img/201703/16181721_cjmR.jpg)
+![](https://static.oschina.net/uploads/img/201703/16181721_cjmR.jpg)
+
 4.2进入点击新建APP，输入你的应用名称，语言，套装ID，之前在开发者中心创建的对应APP IDs，sku不能写中文，点击创建。
 
 ![](https://static.oschina.net/uploads/img/201703/16181721_iI83.jpg)
+
 4.3然后设置好相关的信息，类别，价格与销售服务之类的。
 
 ![](https://static.oschina.net/uploads/img/201703/16181722_saMj.jpg)
+
 4.4选择准备提交，上传屏幕截图，填写APP综合信息等。
 
 ![](https://static.oschina.net/uploads/space/2017/0322/095153_4Mbc_3284589.png)
+
 4.5这里提示要用到Xcode6或者Application loader3.0提交IPA，这需要Mac苹果机，我们这里是要实现在Windows下提交，所以下面会用工具Appuploader上传ipa。
 
 ![](https://static.oschina.net/uploads/img/201703/16181722_ruYQ.jpg)
 
-五、选择证书编译打包
-这里以APPcan平台为例
+五、选择证书编译打包，这里以APPcan平台为例
 
 5.1、选择完工的APP，点击应用打包，选择证书管理、iOS发布证书，上传之前申请的发布证书和申请时设置的密码及发布描述文件，点击检验，APP ids将自动出现，然后保存。
 
@@ -124,7 +130,7 @@ APP IDs在后面创建发布文件，创建APP时都要用到。
 
 5.2选择云端打包，iOS打包，没有推送证书就不勾选支持推送，选择发布版证书，禁用http请求容易审核通过。
 
-https://static.oschina.net/uploads/space/2017/0321/095501_Cehs_3284589.png
+![](https://static.oschina.net/uploads/space/2017/0321/095501_Cehs_3284589.png)
 
 5.3设置好版本号，选择appcan服务器，点击生成安装包。
 
@@ -139,9 +145,11 @@ https://static.oschina.net/uploads/space/2017/0321/095501_Cehs_3284589.png
 6.1打开Appuploader程序，点击Upload.
 
 ![](https://static.oschina.net/uploads/img/201703/16181722_kMkX.jpg)
+
 6.2选择刚生成的iap包
 
 ![](https://static.oschina.net/uploads/img/201703/16181722_kv0G.jpg)
+
 6.3Appuploader将自动上传你的IPA，上传成功了。点击detail，可查看APP信息。
 
 ![](https://static.oschina.net/uploads/img/201703/16181722_o8k0.jpg)
