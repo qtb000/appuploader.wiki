@@ -166,13 +166,4 @@ APP IDs在后面创建发布文件，创建APP时都要用到。
 
 至此就大功告成了，耐心的等着审核了。
 
-在这过程中用到的东西
-
-1、开发者账号
-
-2、Appuploade软件 www.appuploader.net
-
-3、Windows7系统电脑
-
-是不是不用Mac电脑，轻松上架了iOS APP呢！
 
