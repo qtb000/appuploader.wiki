@@ -84,7 +84,7 @@ This certificate is issued to create a good, very simple.
 
 3.2 click +ADD, here are the development of the description file and so on options, select the release of this description file.
 
-![](https://static.oschina.net/uploads/img/201703/16181720_yL4s.jpg)
+![](https://static.oschina.net/uploads/space/2017/0330/113607_fVMK_3284589.png)
 
 3.3 select APP IDs, previously created in the developer center, it will automatically appear.
 
