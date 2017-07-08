@@ -41,6 +41,13 @@ The same time as the above-
  
 
 Second, create a developer certificate
+
+IOS certificate application here to use a tool Appuploader, you can quickly create. P12 and .mobileprovision iOS certificate file.
+
+
+[Appuploader installation tutorial](http://www.applicationloader.net/blog/en/18.html)
+
+
 1, open the software, select the certification.
 
  ![](http://www.applicationloader.net/blog/wp-content/uploads/2017/04/6-4.png)
