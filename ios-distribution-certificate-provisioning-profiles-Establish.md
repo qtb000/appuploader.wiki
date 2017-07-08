@@ -1,5 +1,11 @@
 ![](http://www.applicationloader.net/blog/wp-content/uploads/2017/04/c58adf586a0a12cc0de55c8b255f5342.png)
+
 Create a iOS release certificate
+
+IOS certificate application here to use a tool Appuploader, you can quickly create. P12 and .mobileprovision iOS certificate file.
+
+
+[Appuploader installation tutorial](http://www.applicationloader.net/blog/en/18.html)
 
 1, open the Appuploader, select Certification
 
