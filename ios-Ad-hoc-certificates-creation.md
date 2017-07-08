@@ -73,6 +73,10 @@ Third, create a release test certificate
 
 1, open the software, select Certification.
 
+IOS certificate application here to use a tool Appuploader, you can quickly create. P12 and .mobileprovision iOS certificate file.
+
+Appuploader installation tutorial
+
 ![](http://www.applicationloader.net/blog/wp-content/uploads/2017/04/6-2-1024x658.png)
 
 2, click + ADD to select the release certificate option, click + ADD to select the developer certificate option, enter the certificate name, mailbox, certificate password, click ok to create.
