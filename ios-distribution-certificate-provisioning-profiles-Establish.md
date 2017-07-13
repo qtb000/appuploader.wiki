@@ -77,7 +77,6 @@ Two, create iOS release description file
 
 2, click + ADD, according to the need to select the configuration file type
 
- 
 ![](http://www.applicationloader.net/blog/wp-content/uploads/2017/04/22-1-1024x658.png)
 
 
