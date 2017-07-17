@@ -22,7 +22,7 @@ IOS certificate application here to use a tool Appuploader, you can quickly crea
 
  
 
-2, click + ADD \ select Push Notification service SLL (Sandbox & Producyion) -iOS release push certificate
+2,  click + ADD \ select Apple Push Notification service SSL (Sandbox) -iOS development mode push certificate
 
 Enter the certificate name, password, select your APP for the appids, (appids create tutorials) click ok to create.
 
@@ -52,7 +52,7 @@ Second, iOS release push certificate (shelves to the App Store use)
 
  
 
-2, click + ADD \ select Apple Push Notification service SSL (Sandbox) -iOS development mode push certificate
+2,click + ADD \ select Push Notification service SLL (Sandbox & Producyion) -iOS release push certificate
 
 Enter the certificate name, password, select your APP for the appids, (appids create tutorials) click ok to create.
 
