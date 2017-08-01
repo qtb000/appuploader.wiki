@@ -1,8 +1,8 @@
 ![](http://www.applicationloader.net/blog/wp-content/uploads/2017/07/11.png)
 
-## # Appuploader adds a powerful feature
+## Appuploader adds a powerful feature
 
-## # Free Apple pay developer account, direct use of ordinary Apple id, you can use Appuploader application ios test certificate, packaged ipa installed to non-jailbreak equipment.
+## Free Apple pay developer account, direct use of ordinary Apple id, you can use Appuploader application ios test certificate, packaged ipa installed to non-jailbreak equipment.
 
  
 
