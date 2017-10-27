@@ -9,18 +9,18 @@ Use tutorials
 [Install Appuploader Tutorial](http://www.applicationloader.net/blog/en/18.html)
 
 
-![](http://www.applicationloader.net/blog/wp-content/uploads/2017/04/6.1-1024x658.png)
+![](http://www.applicationloader.net/blog/wp-content/uploads/2017/04/6.1-768x493.png)
 
  
 
 2, select Singel IPA, a single IPA file submitted to the App Store, if you need to upload multiple IPA, please select Multiple Ipa.
 
  
-![](http://www.applicationloader.net/blog/wp-content/uploads/2017/04/6.2-1024x658.png)
+![](http://www.applicationloader.net/blog/wp-content/uploads/2017/04/6.2-768x493.png)
 
 
  
 3, the following tips to upload successfully, and then you can go to itunesconnect submitted to the audit, click on the details of the application information.
 
  
-![](http://www.applicationloader.net/blog/wp-content/uploads/2017/04/6.3-1024x658.png)
+![](http://www.applicationloader.net/blog/wp-content/uploads/2017/04/6.3-768x493.png)
