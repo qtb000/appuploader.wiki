@@ -9,16 +9,10 @@
 
 上传Assets.car文件包
 
+点击解码自动下载压缩包
 
 ![](http://www.applicationloader.net/blog/wp-content/uploads/2019/03/1112.png)
 
-
-
-
-点击解码自动下载压缩包
-
-
-![](http://www.applicationloader.net/blog/wp-content/uploads/2019/03/342-1024x395.png)
 
 
 压缩包里面就是相关的资源文件！
