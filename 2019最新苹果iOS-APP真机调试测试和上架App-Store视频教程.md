@@ -4,6 +4,10 @@
 
 希望可以帮助新手快速了解上架苹果APP流程，快速把自己的APP分发出去。
 
+文档教程
+
+[http://www.applicationloader.net/blog/zh/2443.html](http://www.applicationloader.net/blog/zh/2443.html)
+
 优酷
 
 http://v.youku.com/v_show/id_XMzk0MTMyNDM2NA==.html?spm=a2hzp.8244740.0.0
